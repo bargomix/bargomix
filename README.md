@@ -104,5 +104,5 @@ Academic backend and web projects using Python, APIs, Docker and database-relate
 ## Contact
 
 * GitHub: `@bargomix`
-* Telegram: `@your_telegram`
-* Email: `your_email@example.com`
+* Telegram: `@n.bezborodov`
+* Email: `beznik0912@gmail.com`
